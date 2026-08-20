@@ -14,7 +14,8 @@
     "./package.json": "./package.json"
   },
   "files": [
-    "lib"
+    "lib",
+    "open-in-editor.example.json"
   ],
   "dsh": {
     "client": {
